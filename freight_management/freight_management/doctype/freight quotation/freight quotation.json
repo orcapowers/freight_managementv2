@@ -1,0 +1,43 @@
+{
+  "doctype": "DocType",
+  "name": "Freight Quotation",
+  "module": "Freight Management",
+  "autoname": "naming_series:",
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Series",
+      "fieldtype": "Select",
+      "options": "FQ-.YYYY.-",
+      "default": "FQ-.YYYY.-",
+      "reqd": 1
+    },
+    {
+      "fieldname": "customer",
+      "label": "Customer",
+      "fieldtype": "Link",
+      "options": "Customer",
+      "reqd": 1
+    },
+    {
+      "fieldname": "valid_till",
+      "label": "Valid Till",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "mode_of_transport",
+      "label": "Mode of Transport",
+      "fieldtype": "Select",
+      "options": "Sea\nAir\nLand"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

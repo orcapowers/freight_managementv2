@@ -1,0 +1,8 @@
+
+[project]
+name = "freight_management"
+version = "0.2.1"
+description = "Freight and logistics management for ERPNext"
+authors = [{ name="Orca Powers", email="support@orcapowers.example" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"

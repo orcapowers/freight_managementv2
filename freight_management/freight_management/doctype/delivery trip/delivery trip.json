@@ -1,0 +1,43 @@
+{
+  "doctype": "DocType",
+  "name": "Delivery Trip",
+  "module": "Freight Management",
+  "autoname": "naming_series:",
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Series",
+      "fieldtype": "Select",
+      "options": "DT-.YYYY.-",
+      "default": "DT-.YYYY.-",
+      "reqd": 1
+    },
+    {
+      "fieldname": "job",
+      "label": "Job",
+      "fieldtype": "Link",
+      "options": "Job"
+    },
+    {
+      "fieldname": "customer",
+      "label": "Customer",
+      "fieldtype": "Link",
+      "options": "Customer"
+    },
+    {
+      "fieldname": "subcontractor",
+      "label": "Subcontractor",
+      "fieldtype": "Link",
+      "options": "Supplier"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

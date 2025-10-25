@@ -1,0 +1,8 @@
+{
+  "doctype": "Workspace",
+  "name": "Freight Management",
+  "label": "Freight Management",
+  "public": 1,
+  "category": "Modules",
+  "content": "{\"type\":\"cards\",\"cards\":[{\"label\":\"Job\",\"doctype\":\"Job\"},{\"label\":\"Delivery Trip\",\"doctype\":\"Delivery Trip\"},{\"label\":\"Shipment Cost\",\"doctype\":\"Shipment Cost\"},{\"label\":\"Freight Quotation\",\"doctype\":\"Freight Quotation\"}]}"
+}

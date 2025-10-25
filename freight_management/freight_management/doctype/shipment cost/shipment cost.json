@@ -1,0 +1,36 @@
+{
+  "doctype": "DocType",
+  "name": "Shipment Cost",
+  "module": "Freight Management",
+  "autoname": "naming_series:",
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Series",
+      "fieldtype": "Select",
+      "options": "SC-.YYYY.-",
+      "default": "SC-.YYYY.-",
+      "reqd": 1
+    },
+    {
+      "fieldname": "job",
+      "label": "Job",
+      "fieldtype": "Link",
+      "options": "Job"
+    },
+    {
+      "fieldname": "amount",
+      "label": "Amount",
+      "fieldtype": "Currency"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}
